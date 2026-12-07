@@ -1,4 +1,4 @@
-# Mufi-lang branding
+# Mufi-Lang branding
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/svg/logo-dark.svg">
