@@ -1,0 +1,7 @@
+/* SPDX-License-Identifier: CC-BY-SA-4.0 */
+:root { --mufi-accent:#216c59; --mufi-bg:#f7f8fa; --mufi-panel:#ffffff; --mufi-ink:#20272c; --mufi-muted:#647079; }
+[data-theme="dark"] { --mufi-accent:#83d9b6; --mufi-bg:#141a1d; --mufi-panel:#1b2327; --mufi-ink:#e7efed; --mufi-muted:#a0b0b5; }
+.mufi-logo { display:block; width:160px; max-width:100%; height:auto; }
+.mufi-logo-dark { display:none; }
+[data-theme="dark"] .mufi-logo-light { display:none; }
+[data-theme="dark"] .mufi-logo-dark { display:block; }
